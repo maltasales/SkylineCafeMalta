@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skyline Café Malta — Above the City, Above the Ordinary</title>
+
+  <meta name="description" content="Skyline Café Malta — Your everyday escape above Sliema. Stunning harbour views, craft coffee, cocktails, brunch & more. Located on the 4th floor of M&S Sliema." />
+  <meta name="keywords" content="Skyline Cafe Malta, Sliema cafe, Malta coffee, brunch Malta, harbour view cafe, cocktails Sliema, Valletta view, aperitivo Malta" />
+  <meta name="author" content="Skyline Café Malta" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:url" content="https://skylinecafemalta.netlify.app/" />
+  <meta property="og:title" content="Skyline Café Malta — Above the City, Above the Ordinary" />
+  <meta property="og:description" content="Your everyday escape above Sliema. Stunning harbour views, craft coffee, cocktails & brunch. Rated 5★ on TripAdvisor." />
+  <meta property="og:image" content="assets/og-image.jpg" />
+  <meta property="og:locale" content="en_MT" />
+  <meta property="og:site_name" content="Skyline Café Malta" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Skyline Café Malta" />
+  <meta name="twitter:description" content="Above the city, above the ordinary. Coffee, cocktails & harbour views in Sliema, Malta." />
+  <meta name="twitter:image" content="assets/og-image.jpg" />
+
+  <meta name="geo.region" content="MT" />
+  <meta name="geo.placename" content="Sliema, Malta" />
+  <meta name="geo.position" content="35.90935;14.504495" />
+  <meta name="ICBM" content="35.90935, 14.504495" />
+
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Josefin+Sans:wght@200;300;400;600&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Skyline Café Malta",
+    "url": "https://skylinecafemalta.netlify.app",
+    "telephone": "+35699966313",
+    "email": "info@2wenty2wo.net",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Triq Ix-Xatt, 4th Floor M&S Sliema",
+      "addressLocality": "Sliema",
+      "postalCode": "SLM3113",
+      "addressCountry": "MT"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 35.90935,
+      "longitude": 14.504495
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+        "opens": "09:30",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "11:00",
+        "closes": "19:00"
+      }
+    ],
+    "servesCuisine": ["Cafe","Mediterranean","Brunch"],
+    "priceRange": "€€",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "12",
+      "bestRating": "5"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <img src="assets/logo.png" alt="Skyline Café Malta" />
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Find Us</a></li>
+        <li><a href="tel:+35699966313" class="nav-cta">Reserve</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-video-wrap">
+      <video autoplay muted loop playsinline id="heroVideo" poster="assets/logo.jpg">
+        <source src="assets/hero-video.mkv" type="video/mp4" />
+        <source src="assets/hero-video.mkv" type="video/webm" />
+      </video>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Sliema, Malta · 4th Floor</p>
+      <h1>Above the City.<br /><em>Above the Ordinary.</em></h1>
+      <p class="hero-sub">Coffee · Cocktails · Brunch · Harbour Views</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#contact" class="btn btn-ghost">Find Us</a>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll down">
+      <div class="scroll-line"></div>
+    </a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container about-grid">
+      <div class="about-text" data-animate>
+        <span class="section-label">Our Story</span>
+        <h2>Your everyday<br /><em>escape above the city</em></h2>
+        <p>Perched on the 4th floor above Sliema's waterfront, Skyline Café is where great coffee meets unforgettable views. A family-run haven away from the busy streets below — the perfect spot for morning coffees, relaxed meetings, light lunches, and golden-hour aperitivo moments.</p>
+        <p>From carefully crafted Lavazza coffees to refreshing spritzes, sharing platters, and easy bites — everything we do is about good taste, good company, and beautiful surroundings.</p>
+        <p class="about-tagline"><em>"Come for the view. Stay for the atmosphere."</em></p>
+        <div class="about-badges">
+          <div class="badge"><strong>5.0 ★</strong><span>TripAdvisor</span></div>
+          <div class="badge"><strong>2 for 1</strong><span>Happy Hour</span></div>
+          <div class="badge"><strong>Free</strong><span>WiFi</span></div>
+          <div class="badge"><strong>Al Fresco</strong><span>Terrace</span></div>
+        </div>
+      </div>
+      <div class="about-image-stack" data-animate>
+        <div class="img-card img-card--main">
+          <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/85/5d/20/terrace-view.jpg?w=900&h=500&s=1" alt="Skyline Café terrace view over Sliema harbour" loading="lazy" />
+        </div>
+        <div class="img-card img-card--accent">
+          <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/06/fb/0b/our-view.jpg?w=900&h=500&s=1" alt="Stunning harbour view from Skyline Café" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRIP -->
+  <div class="highlights-strip">
+    <div class="strip-inner">
+      <span>☀️ Harbour Views</span><span class="dot">·</span>
+      <span>☕ Lavazza Coffee</span><span class="dot">·</span>
+      <span>🍹 Cocktails &amp; Spritzes</span><span class="dot">·</span>
+      <span>🥐 Brunch until 3pm</span><span class="dot">·</span>
+      <span>🧀 Sharing Platters</span><span class="dot">·</span>
+      <span>🌅 Sunset Aperitivo</span><span class="dot">·</span>
+      <span>📶 Free WiFi</span><span class="dot">·</span>
+      <span>💳 Cards Accepted</span>
+    </div>
+  </div>
+
+  <!-- MENU -->
+  <section id="menu">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-label">What We Serve</span>
+        <h2>The Menu</h2>
+        <p>Fresh ingredients, crafted with care. From sunrise coffees to sunset cocktails.</p>
+      </div>
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-tab="breakfast">Breakfast &amp; Brunch</button>
+        <button class="tab-btn" data-tab="light">Light Bites</button>
+        <button class="tab-btn" data-tab="drinks">Drinks</button>
+        <button class="tab-btn" data-tab="cocktails">Cocktails</button>
+        <button class="tab-btn" data-tab="desserts">Desserts</button>
+      </div>
+
+      <div class="tab-content active" id="tab-breakfast">
+        <p class="tab-note">Available until 3:00 PM</p>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-header"><h4>Avo &amp; Egg Heaven</h4><span class="price">€10.50</span></div>
+            <p>Toasted sourdough, smashed avocado and your choice of poached or fried egg</p>
+            <span class="allergens">G, E</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header"><h4>Miso Scrambled Eggs</h4><span class="price">€8.50</span></div>
+            <p>Toasted sourdough topped with soft scrambled eggs, miso mayo, crispy onions and sesame seeds</p>
+            <span class="allergens">G, E, So, Se</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header"><h4>Morning Ranchero</h4><span class="price">€9.50</span></div>
+            <p>Toasted sourdough with avocado mash, warm black bean salsa and fresh herbs</p>
+            <span class="allergens vegan">Vegan · G</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header"><h4>Smoked Salmon &amp; Cream Cheese Croissant</h4><span class="price">€11.50</span></div>
+            <p>Butter croissant filled with cream cheese, smoked salmon, dill, pickled onions and capers</p>
+            <span class="allergens">G, M, F</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header"><h4>Parma &amp; Parmesan Croissant</h4><span class="price">€9.50</span></div>
+            <p>Butter croissant with basil pesto, rocket leaves, Parma ham and Grana shavings</p>
+            <span class="allergens">G, M, Tn</span>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header"><h4>Ham &amp; Cheese Croissant</h4><span class="price">€7.50</span></div>
+            <p>Butter croissant with garlic and herb butter, ham and cheddar cheese</p>
+            <span class="allergens">G, M</span>
+          </div>
+          <div class="menu-item featured">
+            <div class="menu-item-header"><h4>Honey &amp; Orange Zest Crêpes ✦</h4><span class="price">Ask us</span></div>
+            <p>House crêpes with honey and orange zest — our guests' favourite, especially with an Aperol Spritz</p>
+            <span class="allergens">G, E, M</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-light">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-header"><h4>Antipasto Platter</h4><span class="price">Market Price</span></div>
+            <p>A gorgeous sharing board of cured meats, cheeses, olives and seasonal bites — perfect with wine</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header"><h4>Soups &amp; Sandwiches</h4><span class="price">From €6</span></div>
+            <p>Daily rotating selection of freshly made soups, sandwiches and paninis with seasonal ingredients</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header"><h4>Easy Bites</h4><span class="price">From €5</span></div>
+            <p>Light snacks and nibbles perfect for sharing. Ask our team for today's selection</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-drinks">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-header"><h4>Lavazza Espresso</h4><span class="price">From €2</span></div>
+            <p>Premium Lavazza espresso — perfectly extracted, praised by espresso connoisseurs across Malta</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header"><h4>Specialty Coffee</h4><span class="price">From €3</span></div>
+            <p>Flat white, cappuccino, latte, cold brew and seasonal specials crafted by our baristas</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header"><h4>Teas &amp; Infusions</h4><span class="price">From €2.50</span></div>
+            <p>Curated selection of herbal and classic teas, served with harbour view included</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header"><h4>Fresh Juices &amp; Soft Drinks</h4><span class="price">From €3</span></div>
+            <p>Cold-pressed juices, lemonades and soft drinks to refresh on those sunny Malta afternoons</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header"><h4>Wine &amp; Beer</h4><span class="price">From €4</span></div>
+            <p>Carefully selected wines by glass or bottle, and chilled beers — perfect for a leisurely afternoon</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-cocktails">
+        <div class="menu-grid">
+          <div class="menu-item featured">
+            <div class="menu-item-header"><h4>Aperol Spritz ✦</h4><span class="price">Happy Hour 2 for 1</span></div>
+            <p>The perfect sunset sipper — Aperol, Prosecco and soda with a slice of orange</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header"><h4>Seasonal Cocktails</h4><span class="price">Ask us</span></div>
+            <p>Our bartenders craft rotating seasonal cocktails inspired by the Mediterranean</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header"><h4>Classic Cocktails</h4><span class="price">From €8</span></div>
+            <p>Timeless classics — mojitos, negronis, gin &amp; tonic and more</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header"><h4>Mocktails</h4><span class="price">From €5</span></div>
+            <p>Beautiful alcohol-free options with all the flair — perfect for any time of day</p>
+          </div>
+        </div>
+        <div class="happy-hour-banner">
+          <div class="happy-hour-inner">
+            <span class="hh-icon">🍸</span>
+            <div>
+              <strong>All Day Happy Hour · 2 for 1 Cocktails</strong>
+              <p>Yes — all day, every day. Come early, stay late.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-desserts">
+        <div class="menu-grid">
+          <div class="menu-item featured">
+            <div class="menu-item-header"><h4>Chocolate Cannoli ✦</h4><span class="price">Ask us</span></div>
+            <p>Our guests keep coming back just for these. Crispy pastry shells filled with rich chocolate cream</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header"><h4>House Desserts</h4><span class="price">From €5</span></div>
+            <p>Rotating selection of seasonal desserts made in-house with quality ingredients</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-header"><h4>Pastries &amp; Sweet Bites</h4><span class="price">From €3</span></div>
+            <p>Perfect companions for your morning coffee — freshly baked pastries and sweet treats</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-label">The View &amp; The Vibe</span>
+        <h2>Gallery</h2>
+      </div>
+    </div>
+    <div class="gallery-masonry">
+      <div class="gallery-item tall" data-animate>
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/85/5d/20/terrace-view.jpg?w=900&h=900&s=1" alt="Skyline Café terrace with Sliema harbour view" loading="lazy" />
+        <div class="gallery-caption">The Terrace</div>
+      </div>
+      <div class="gallery-item" data-animate>
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/06/fb/0b/our-view.jpg?w=600&h=400&s=1" alt="Panoramic view of Sliema harbour" loading="lazy" />
+        <div class="gallery-caption">Harbour View</div>
+      </div>
+      <div class="gallery-item" data-animate>
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/06/fb/0a/cocktails-with-a-view.jpg?w=600&h=400&s=1" alt="Cocktails with harbour view" loading="lazy" />
+        <div class="gallery-caption">Cocktails with a View</div>
+      </div>
+      <div class="gallery-item" data-animate>
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/85/5d/1d/terrace-view.jpg?w=600&h=400&s=1" alt="Interior of Skyline Café" loading="lazy" />
+        <div class="gallery-caption">Interior</div>
+      </div>
+      <div class="gallery-item tall" data-animate>
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/06/fb/07/brunch.jpg?w=600&h=900&s=1" alt="Brunch at Skyline Café Malta" loading="lazy" />
+        <div class="gallery-caption">Weekend Brunch</div>
+      </div>
+      <div class="gallery-item" data-animate>
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/27/25/ed/caption.jpg?w=600&h=400&s=1" alt="Skyline Café Malta ambiance" loading="lazy" />
+        <div class="gallery-caption">Sunny Afternoons</div>
+      </div>
+      <div class="gallery-item" data-animate>
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/27/25/ec/caption.jpg?w=600&h=400&s=1" alt="Dining at Skyline Café" loading="lazy" />
+        <div class="gallery-caption">Light Bites</div>
+      </div>
+      <div class="gallery-item" data-animate>
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/32/f3/e6/ab/caption.jpg?w=600&h=400&s=1" alt="Food at Skyline Café Malta" loading="lazy" />
+        <div class="gallery-caption">Fresh &amp; Seasonal</div>
+      </div>
+      <div class="gallery-item wide" data-animate>
+        <img src="https://media-cdn.tripadvisor.com/media/photo-m/1280/32/85/5d/20/terrace-view.jpg" alt="Full panoramic terrace view" loading="lazy" />
+        <div class="gallery-caption">Valletta · Manoel Island · Gżira — All From Your Table</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-label">What Guests Say</span>
+        <h2>5 Stars <em>Every Time</em></h2>
+        <p>Rated 5.0 ★ on TripAdvisor — here's what our guests are saying</p>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card" data-animate>
+          <div class="stars">★★★★★</div>
+          <blockquote>"The views are absolutely wow — seeing Manoel Island, Valletta, and parts of Gżira and Sliema while relaxing was something special."</blockquote>
+          <cite>— Renral M., Malta · May 2026</cite>
+        </div>
+        <div class="review-card" data-animate>
+          <div class="stars">★★★★★</div>
+          <blockquote>"The doors open, and that's it. That's the view I needed. The breeze, the smell of the sea — absolutely unreal. I ended up staying much longer than planned."</blockquote>
+          <cite>— Irena P., Belgrade · May 2026</cite>
+        </div>
+        <div class="review-card" data-animate>
+          <div class="stars">★★★★★</div>
+          <blockquote>"Add in a great menu and charming staff and you've got a jewel of a rest stop. The cocktails are delicious — 2 for 1 all day happy hour is a bonus!"</blockquote>
+          <cite>— Elayn S. · May 2026</cite>
+        </div>
+        <div class="review-card" data-animate>
+          <div class="stars">★★★★★</div>
+          <blockquote>"If you are an espresso connoisseur, good espresso is everywhere in Malta — but if you want something better, get one here. You will ♥ it."</blockquote>
+          <cite>— Pep · May 2026</cite>
+        </div>
+        <div class="review-card" data-animate>
+          <div class="stars">★★★★★</div>
+          <blockquote>"Perfect place in Sliema for casual food and drinks above the crowded streets, but full of Malta's sunny atmosphere. Gorgeous antipasto platter."</blockquote>
+          <cite>— Jenny Scrumble, Ireland · March 2026</cite>
+        </div>
+        <div class="review-card" data-animate>
+          <div class="stars">★★★★★</div>
+          <blockquote>"Amazing place with amazing view, amazing food and service that pays attention not only to the smallest details, but also to you."</blockquote>
+          <cite>— Dave P., Wigan · May 2026</cite>
+        </div>
+      </div>
+      <div class="tripadvisor-cta" data-animate>
+        <a href="https://www.tripadvisor.com/Restaurant_Review-g190327-d34115909" target="_blank" rel="noopener" class="btn btn-outline">
+          Read All Reviews on TripAdvisor →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info" data-animate>
+        <span class="section-label">Visit Us</span>
+        <h2>Find <em>Skyline Café</em></h2>
+        <div class="contact-detail">
+          <div class="contact-icon">📍</div>
+          <div>
+            <strong>Location</strong>
+            <p>4th Floor, Marks &amp; Spencer<br />Triq Ix-Xatt, Sliema SLM3113<br />Malta</p>
+            <a href="https://maps.app.goo.gl/YYVS44QtNNiUPQXf8" target="_blank" rel="noopener" class="map-link">Open in Google Maps →</a>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <strong>Opening Hours</strong>
+            <div class="hours-table">
+              <div class="hours-row"><span>Mon – Sat</span><span>9:30 AM – 7:00 PM</span></div>
+              <div class="hours-row"><span>Sunday</span><span>11:00 AM – 7:00 PM</span></div>
+              <div class="hours-row highlight"><span>Happy Hour</span><span>All Day · 2 for 1 🍸</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">📞</div>
+          <div>
+            <strong>Phone</strong>
+            <a href="tel:+35699966313">+356 9996 6313</a>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <strong>Email</strong>
+            <a href="mailto:info@2wenty2wo.net">info@2wenty2wo.net</a>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="https://www.facebook.com/share/r/1ETuavZQ17/" target="_blank" rel="noopener" class="social-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            Facebook
+          </a>
+          <a href="https://www.instagram.com/skylinecafemalta" target="_blank" rel="noopener" class="social-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            Instagram
+          </a>
+          <a href="https://www.tripadvisor.com/Restaurant_Review-g190327-d34115909" target="_blank" rel="noopener" class="social-btn">⭐ TripAdvisor</a>
+        </div>
+      </div>
+      <div class="map-embed" data-animate>
+        <iframe
+          title="Skyline Café Malta location"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d820.0!2d14.504495!3d35.90935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x130e4526a5558f35%3A0xe9e0e5e1c0c3c0c3!2sSkyline%20Cafe%20Malta!5e0!3m2!1sen!2smt!4v1716000000000"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <img src="assets/logo.png" alt="Skyline Café Malta" />
+        <p>Above the City. Above the Ordinary.</p>
+      </div>
+      <div class="footer-links">
+        <nav>
+          <a href="#about">About</a>
+          <a href="#menu">Menu</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Find Us</a>
+        </nav>
+      </div>
+      <div class="footer-contact">
+        <p><a href="tel:+35699966313">+356 9996 6313</a></p>
+        <p><a href="mailto:info@2wenty2wo.net">info@2wenty2wo.net</a></p>
+        <p>Triq Ix-Xatt, Sliema, Malta</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Skyline Café Malta. All rights reserved.</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/share/r/1ETuavZQ17/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/skylinecafemalta" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tripadvisor.com/Restaurant_Review-g190327-d34115909" target="_blank" rel="noopener">TripAdvisor</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
